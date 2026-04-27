@@ -7,7 +7,7 @@ import { Product, CartItem } from './data.service';
   providedIn: 'root'
 })
 export class ApiService {
-  private apiUrl = 'https://scentify-backend-6vsi.onrender.com';
+  private apiUrl = 'http://localhost:3000';
   private cartSubject = new BehaviorSubject<CartItem[]>([]);
   public cart$ = this.cartSubject.asObservable();
 

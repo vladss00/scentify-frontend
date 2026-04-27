@@ -1595,15 +1595,15 @@
 }
 
 // ===== RESPONSIVE NAVBAR =====
+// ===== RESPONSIVE NAVBAR =====
 
-.desktop-nav { display: flex; }
-.mobile-nav  { display: none; }
+ion-buttons.desktop-nav { display: flex !important; }
+ion-buttons.mobile-nav  { display: none !important; }
 
 @media (max-width: 768px) {
-  .desktop-nav { display: none !important; }
-  .mobile-nav  { display: flex !important; align-items: center; gap: 4px; }
+  ion-buttons.desktop-nav { display: none !important; }
+  ion-buttons.mobile-nav  { display: flex !important; align-items: center; gap: 4px; }
 }
-
 // Burger Button
 .burger-btn {
   display: flex;
@@ -2256,4 +2256,18 @@
   align-items: center;
   justify-content: center;
   padding: 0 5px;
+}
+
+ion-toolbar {
+  ion-buttons[slot="end"].desktop-nav {
+    display: flex !important;
+    align-items: center !important;
+  }
+  ion-buttons[slot="end"].mobile-nav {
+    display: none !important;
+  }
+  @media (max-width: 768px) {
+    ion-buttons[slot="end"].desktop-nav { display: none !important; }
+    ion-buttons[slot="end"].mobile-nav  { display: flex !important; align-items: center !important; }
+  }
 }
